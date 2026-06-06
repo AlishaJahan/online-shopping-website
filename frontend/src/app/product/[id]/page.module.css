@@ -1,0 +1,294 @@
+.main {
+  padding: 32px 0 64px 0;
+}
+
+.breadcrumb {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+  display: flex;
+  gap: 8px;
+}
+
+.breadcrumb a:hover {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 45% 1fr;
+  gap: 40px;
+  background-color: var(--card-bg);
+  padding: 32px;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+    padding: 16px;
+    gap: 24px;
+  }
+}
+
+.imageSection {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: sticky;
+  top: 100px;
+  height: fit-content;
+}
+
+.mainImageWrapper {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background-color: #f8fafc;
+  width: 100%;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.mainImage {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.mainImageWrapper:hover .mainImage {
+  transform: scale(1.04);
+}
+
+.actionButtons {
+  display: flex;
+  gap: 16px;
+}
+
+.actionButtons button {
+  flex: 1;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 2px;
+}
+
+.infoSection {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--text-main);
+  line-height: 1.3;
+}
+
+.ratingRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 16px;
+}
+
+.reviewsText {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.priceRow {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.originalPrice {
+  font-size: 16px;
+  text-decoration: line-through;
+  color: var(--text-muted);
+}
+
+.discount {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--success);
+}
+
+.stockStatus {
+  font-size: 13px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 2px;
+  width: fit-content;
+}
+
+.inStock {
+  background-color: #e8f5e9;
+  color: var(--success);
+}
+
+.lowStock {
+  background-color: #fff3e0;
+  color: #ef6c00;
+}
+
+.outOfStock {
+  background-color: #ffebee;
+  color: var(--error);
+}
+
+.descriptionBox {
+  line-height: 1.6;
+  color: var(--text-main);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.descriptionTitle {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.specTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+.specRow {
+  border-bottom: 1px solid var(--border-color);
+}
+
+.specKey {
+  padding: 10px 16px;
+  color: var(--text-muted);
+  width: 30%;
+  font-weight: 500;
+  text-align: left;
+}
+
+.specVal {
+  padding: 10px 16px;
+  color: var(--text-main);
+}
+
+.qtySelector {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.qtyLabel {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.qtyControls {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border-color);
+  border-radius: 2px;
+  overflow: hidden;
+  width: fit-content;
+}
+
+.qtyBtn {
+  background: #f8fafc;
+  border: none;
+  cursor: pointer;
+  width: 36px;
+  height: 32px;
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.qtyBtn:hover {
+  background-color: var(--border-color);
+}
+
+.qtyInput {
+  width: 44px;
+  height: 32px;
+  border: none;
+  border-left: 1px solid var(--border-color);
+  border-right: 1px solid var(--border-color);
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 0;
+}
+.qtyInput::-webkit-inner-spin-button, 
+.qtyInput::-webkit-outer-spin-button { 
+  -webkit-appearance: none; 
+  margin: 0; 
+}
+
+/* Reviews List Section */
+.reviewsSection {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: var(--card-bg);
+  padding: 32px;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+}
+
+.reviewCard {
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.reviewCard:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.reviewHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.reviewerName {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.reviewDate {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.reviewComment {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text-main);
+}

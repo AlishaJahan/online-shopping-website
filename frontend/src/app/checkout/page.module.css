@@ -1,0 +1,243 @@
+.main {
+  padding: 32px 0 64px 0;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.layoutGrid {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 992px) {
+  .layoutGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.checkoutForm {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.section {
+  background-color: var(--card-bg);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.sectionHeader {
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--border-color);
+  background-color: var(--primary);
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.stepNum {
+  background-color: white;
+  color: var(--primary);
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.sectionBody {
+  padding: 24px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 576px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.formGroupLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.fullWidth {
+  grid-column: 1 / -1;
+}
+
+/* Payment Selector Option */
+.paymentOption {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.paymentOption:last-child {
+  margin-bottom: 0;
+}
+
+.paymentOption:hover {
+  background-color: var(--primary-light);
+}
+
+.activePayment {
+  border-color: var(--primary);
+  background-color: var(--primary-light);
+}
+
+.paymentRadio {
+  width: auto;
+  margin-top: 4px;
+  cursor: pointer;
+}
+
+.paymentDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.paymentName {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.paymentDesc {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* Sidebar Order Details */
+.sidebarCard {
+  background-color: var(--card-bg);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.sidebarHeader {
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--border-color);
+  font-weight: 700;
+  font-size: 15px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.orderItems {
+  max-height: 240px;
+  overflow-y: auto;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.orderItemRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+}
+
+.miniImage {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 2px;
+  background-color: #f8fafc;
+}
+
+.miniDetails {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.miniName {
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 180px;
+}
+
+.miniQty {
+  color: var(--text-muted);
+}
+
+.miniPrice {
+  font-weight: 600;
+}
+
+.summaryBody {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.grandTotalRow {
+  border-top: 1px dashed var(--border-color);
+  padding-top: 14px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.submitBtn {
+  width: 100%;
+  padding: 14px;
+  font-weight: 700;
+  font-size: 15px;
+  border-radius: 2px;
+  margin-top: 12px;
+}
+
+.errorText {
+  color: var(--error);
+  font-size: 12px;
+  margin-top: 4px;
+}

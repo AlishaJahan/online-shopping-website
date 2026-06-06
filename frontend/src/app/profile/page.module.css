@@ -1,0 +1,204 @@
+.main {
+  padding: 32px 0 64px 0;
+}
+
+.layoutGrid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 768px) {
+  .layoutGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Sidebar Profile Info Card */
+.sidebarCard {
+  background-color: var(--card-bg);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: var(--primary-light);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 700;
+  border: 2px solid var(--primary);
+}
+
+.userName {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.userEmail {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: -10px;
+}
+
+.logoutBtn {
+  width: 100%;
+  padding: 10px;
+  font-weight: 600;
+  margin-top: 12px;
+}
+
+/* Orders List panel */
+.contentArea {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.panel {
+  background-color: var(--card-bg);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.panelHeader {
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--border-color);
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.orderCard {
+  border-bottom: 1px solid var(--border-color);
+  padding: 24px;
+}
+
+.orderCard:last-child {
+  border-bottom: none;
+}
+
+.orderHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.orderId {
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.orderDate {
+  color: var(--text-muted);
+}
+
+.orderTotal {
+  font-weight: 700;
+  color: var(--primary);
+  font-size: 15px;
+}
+
+.statusTag {
+  padding: 4px 10px;
+  border-radius: 2px;
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.statusPending {
+  background-color: #fff3e0;
+  color: #ef6c00;
+}
+
+.statusDelivered {
+  background-color: #e8f5e9;
+  color: var(--success);
+}
+
+.orderItemsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.orderItemRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.itemImage {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background-color: #f8fafc;
+  padding: 2px;
+}
+
+.itemInfo {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+}
+
+.itemName {
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.itemQty {
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.itemPrice {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Empty State */
+.emptyState {
+  padding: 48px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.emptyIcon {
+  font-size: 48px;
+}
+
+.emptyTitle {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.emptyDesc {
+  color: var(--text-muted);
+  max-width: 320px;
+}
